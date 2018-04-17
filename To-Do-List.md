@@ -1,6 +1,6 @@
 # Data Generation
 - [ ] OD matrices for whole day and whole network
-    - [ ] maximum entropy
+    - [ ] **maximum entropy** @yeesian
     - [ ] physical properties @juliayyan
 - [ ] utility weights for different commute-routes
 - [ ] commuter path generation @yeesian
