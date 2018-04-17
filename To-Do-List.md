@@ -7,6 +7,7 @@
 # Model Improvements
 - [ ] adding walking edges (substitutable stations)
 - [ ] key vs. non-key bus routes decision
+- [ ] coverage constraints
 
 # Computational Experiments
 
