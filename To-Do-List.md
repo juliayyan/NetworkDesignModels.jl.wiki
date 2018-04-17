@@ -8,6 +8,7 @@
 - [ ] key vs. non-key bus routes decision
 - [ ] coverage constraints
 - [ ] adding walking edges (substitutable stations)
+- [ ] time periods of early-morning, main-day, late-night -- don't want network to change too drastically between them
 
 # Computational Experiments
 
