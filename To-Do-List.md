@@ -1,5 +1,7 @@
 # Data Generation
-- [ ] OD matrices for whole day and whole network @yeesian @juliayyan
+- [ ] OD matrices for whole day and whole network
+    - [ ] maximum entropy
+    - [ ] physical properties @juliayyan
 - [ ] utility weights for different commute-routes
 - [ ] commuter path generation @yeesian
 - [ ] more service lines (extra GTFS files for extra lines)
