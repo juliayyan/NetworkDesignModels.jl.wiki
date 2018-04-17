@@ -5,9 +5,9 @@
 - [ ] more service lines (extra GTFS files for extra lines)
 
 # Model Improvements
-- [ ] adding walking edges (substitutable stations)
 - [ ] key vs. non-key bus routes decision
 - [ ] coverage constraints
+- [ ] adding walking edges (substitutable stations)
 
 # Computational Experiments
 
