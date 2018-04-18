@@ -3,6 +3,7 @@
     - [ ] **maximum entropy** @yeesian
         - [x] [generate turnstile data for buses](https://github.com/yeesian/MitsubishiNotebooks/pull/31/commits/59d96891c351e689bda58b2884e6108df87b09ed)
         - [ ] collate all turnstile data into a single network
+        - [ ] compute proportion values based on turnstile data
     - [ ] **physical properties** @juliayyan
 - [ ] utility weights for different commute-routes
 - [ ] commuter path generation @yeesian
