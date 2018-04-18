@@ -1,6 +1,8 @@
 # Data Generation
 - [ ] OD matrices for whole day and whole network
     - [ ] **maximum entropy** @yeesian
+        - [x] [generate turnstile data for buses](https://github.com/yeesian/MitsubishiNotebooks/pull/31/commits/59d96891c351e689bda58b2884e6108df87b09ed)
+        - [ ] collate all turnstile data into a single network
     - [ ] **physical properties** @juliayyan
 - [ ] utility weights for different commute-routes
 - [ ] commuter path generation @yeesian
