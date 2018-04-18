@@ -18,7 +18,7 @@
 # Computational Experiments
 - [ ] budget
 - [ ] variation in network by time of day
-- [ ] "the price of coverage"
+- [ ] "the price of coverage" (yeesian: I forgot what we meant by this)
 
 # Writing
 - [ ] lit review @juliayyan
