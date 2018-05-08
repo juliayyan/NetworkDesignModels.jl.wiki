@@ -4,7 +4,8 @@
         - [x] [generate turnstile data for buses](https://github.com/yeesian/MitsubishiNotebooks/pull/31/commits/59d96891c351e689bda58b2884e6108df87b09ed)
         - [x] [collate all turnstile data into a single network](https://github.com/yeesian/MitsubishiNotebooks/commit/1bee5784598767057718d362dfa72df02d6f5a8e)
         - [x] [compute proportion values based on apc data](https://github.com/juliayyan/TransitNetworks.jl/pull/7/commits/fbc9245ddfe79652df19f5ac4fdb76b7368d40a9)
-    - [ ] **physical properties** @juliayyan
+    - [x] **physical properties** @juliayyan
+        - it turned out that old implementation with absolute values was significantly faster
 - [ ] utility weights for different commute-routes
 - [ ] commuter path generation @yeesian
 - [x] [**more service lines** (extra GTFS files for extra lines)](https://github.com/yeesian/MitsubishiNotebooks/commit/1bee5784598767057718d362dfa72df02d6f5a8e) @yeesian
