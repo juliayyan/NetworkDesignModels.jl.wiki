@@ -11,6 +11,7 @@
 - [ ] utility weights for different commute-routes
 - [ ] commuter path generation @yeesian
 - [x] [**more service lines** (extra GTFS files for extra lines)](https://github.com/yeesian/MitsubishiNotebooks/commit/1bee5784598767057718d362dfa72df02d6f5a8e) @yeesian
+- [ ] heuristic generation of more service lines that MBTA hasn't considered
 
 # Model Improvements
 - [ ] key vs. non-key bus routes decision @juliayyan
