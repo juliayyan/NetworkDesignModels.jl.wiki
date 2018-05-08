@@ -18,7 +18,7 @@
 # Computational Experiments
 - [ ] budget
 - [ ] variation in network by time of day
-- [ ] "the price of coverage" (yeesian: I forgot what we meant by this)
+- [ ] "the price of coverage" (yeesian: I forgot what we meant by this) (julia: how does adding coverage constraints impact the objective function of ridership.  will go down bc we're adding constraints, but by how much?)
 
 # Writing
 - [ ] lit review @juliayyan
