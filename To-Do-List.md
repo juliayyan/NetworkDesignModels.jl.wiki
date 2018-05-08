@@ -23,6 +23,10 @@
 - [ ] variation in network by time of day
 - [ ] ["the price of continuity"](https://github.com/yeesian/MitsubishiNotebooks/blob/continuity/notebooks/9b-julia-continuity.ipynb) 
 - [ ] "the price of coverage" (yeesian: I forgot what we meant by this) (julia: how does adding coverage constraints impact the objective function of ridership.  will go down bc we're adding constraints, but by how much?)
+   - [ ] are coverage constraints feasible? if not feasible, how to edit so feasible?
+   - [ ] are coverage constraints binding?
+   - [ ] how does coverage compare between low- vs. high-income tracts as budget changes?
+
 
 # Writing
 - [ ] lit review @juliayyan
