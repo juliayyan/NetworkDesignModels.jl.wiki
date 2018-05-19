@@ -5,8 +5,15 @@
 5. [Urban Ring Project (MBTA)](https://en.wikipedia.org/wiki/Urban_Ring_Project_(MBTA))
 6. [Boston BRT](http://www.bostonbrt.org/the-brt-report/)
 
-Data_driven Redesign proposals
+Papers
+1. [Data-Driven Transit Network Design From Mobile Phone Trajectories](https://ieeexplore.ieee.org/document/7471487/)
+2. [Data driven improvements in public transport: the Dutch example](https://link.springer.com/article/10.1007/s12469-015-0114-7)
+3. [Mathematical programming formulations for transit network design](https://www.sciencedirect.com/science/article/pii/S0191261515000491)
+4. [Sustainable urban transit network design](https://www.sciencedirect.com/science/article/pii/S096585641500110X)
+5. [Transit network design and scheduling: A global review](https://www.sciencedirect.com/science/article/pii/S0965856408000888)
+6. [A review of urban transportation network design problems](https://www.sciencedirect.com/science/article/pii/S0377221713000106)
+7. [Transit network design: A procedure and an application to a large urban area](https://www.sciencedirect.com/science/article/pii/S0968090X10001397)
+
+Articles
 1. [Using New Data to Improve Transit Networks](https://www.edrgroup.com/blog/using-new-data-to-improve-transit-networks-1.html)
-2. [Data-Driven Transit Network Design From Mobile Phone Trajectories](https://ieeexplore.ieee.org/document/7471487/)
-3. [Data driven improvements in public transport: the Dutch example](https://link.springer.com/article/10.1007/s12469-015-0114-7)
-4. [Data-driven transit design](https://medium.com/the-data-experience/data-driven-transit-design-9454bc9ed059)
+2. [Data-driven transit design](https://medium.com/the-data-experience/data-driven-transit-design-9454bc9ed059)
