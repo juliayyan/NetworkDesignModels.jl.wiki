@@ -24,6 +24,9 @@ under demand uncertainty](https://www.sciencedirect.com/science/article/pii/S019
 15. [Robust transit network design with stochastic demand considering development density](https://www.sciencedirect.com/science/article/pii/S0191261515001216)
 16. [Path based algorithms for metro network design](https://www.sciencedirect.com/science/article/pii/S0305054815000878)
 17. [Transit route network design-maximizing direct and transfer demand density](https://www.sciencedirect.com/science/article/pii/S0968090X11001689)
+18. [Demand responsive urban public transport system design: Methodology and application](https://www.sciencedirect.com/science/article/pii/S0965856408000281)
+19. [Rapid transit network design for optimal cost and origin–destination demand capture](https://www.sciencedirect.com/science/article/pii/S0305054813001706)
+20. 
 
 Articles
 1. [Using New Data to Improve Transit Networks](https://www.edrgroup.com/blog/using-new-data-to-improve-transit-networks-1.html)
