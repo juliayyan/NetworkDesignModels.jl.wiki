@@ -6,6 +6,8 @@
 6. [Boston BRT](http://www.bostonbrt.org/the-brt-report/)
 
 Papers
+0. [Trends in Public Transportation Ridership:
+Implications for Federal Policy](https://fas.org/sgp/crs/misc/R45144.pdf)
 1. [Data-Driven Transit Network Design From Mobile Phone Trajectories](https://ieeexplore.ieee.org/document/7471487/)
 2. [Data driven improvements in public transport: the Dutch example](https://link.springer.com/article/10.1007/s12469-015-0114-7)
 3. [Mathematical programming formulations for transit network design](https://www.sciencedirect.com/science/article/pii/S0191261515000491)
