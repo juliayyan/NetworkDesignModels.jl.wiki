@@ -36,3 +36,4 @@ Articles
 1. [Using New Data to Improve Transit Networks](https://www.edrgroup.com/blog/using-new-data-to-improve-transit-networks-1.html)
 2. [Data-driven transit design](https://medium.com/the-data-experience/data-driven-transit-design-9454bc9ed059)
 3. [The Transit Ridership Recipe](http://humantransit.org/basics/the-transit-ridership-recipe)
+4. [Automating the Evaluation of MBTA Service Coverage](http://www.mbtabackontrack.com/blog/85-automating-the-evaluation-of-mbta-service-coverage)
